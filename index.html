@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#b9dcf8">
+    <title>Happy Birthday Mas Arun🩵</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Musik -->
+    <audio id="music" loop>
+        <source src="lagu.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Bintang dan awan -->
+    <div class="sky" id="sky"></div>
+
+    <!-- Navigasi -->
+    <nav class="navbar">
+        <div class="logo">☁️ For My Boyfriend</div>
+        <button class="music-btn" id="musicBtn"
+                onclick="toggleMusic()">
+            🎵 Play Music
+        </button>
+    </nav>
+
+    <!-- Halaman utama -->
+    <header class="hero">
+        <div class="floating-cloud cloud-one">☁️</div>
+        <div class="floating-cloud cloud-two">☁️</div>
+        <div class="floating-cloud cloud-three">☁️</div>
+
+        <div class="hero-content">
+            <p class="eyebrow">A LITTLE GIFT MADE WITH LOVE</p>
+
+            <div class="hero-sticker">🧸 🎂 🩵</div>
+
+            <h1>Happy Birthday</h1>
+            <h2>Massss! ♡</h2>
+
+            <p class="hero-description">
+                Today is your special day!
+                Semoga hari ini dipenuhi dengan
+                senyum, tawa, dan banyak kebahagiaan.
+            </p>
+
+            <button class="primary-btn"
+                    onclick="openSurprise()">
+                Open Your Gift 🎁
+            </button>
+
+            <div class="scroll-text">
+                Scroll pelan-pelan yaa ↓
+            </div>
+        </div>
+    </header>
+
+    <!-- Pesan -->
+    <section class="section">
+        <p class="section-label">♡ A LETTER FOR YOU ♡</p>
+        <h2>Dear, Sayang 💌</h2>
+
+        <div class="letter">
+            <div class="letter-icon">💌</div>
+
+            <p>Happy birthday, Massss! 🥳</p>
+
+            <p>
+                Hari ini adalah hari spesial karena
+                seseorang yang sangat berharga sedang
+                bertambah usia.
+            </p>
+
+            <p>
+                Semoga kamu selalu bahagia dan semua
+                impianmu terwujud!
+            </p>
+
+            <p>
+                Semoga setiap langkahmu dipenuhi
+                keberuntungan, setiap harimu punya
+                alasan untuk tersenyum, dan semua
+                hal baik selalu datang kepadamu.
+            </p>
+
+            <p>
+                Jangan lupa istirahat, jangan terlalu
+                sering overthinking, dan jangan lupa
+                bahagia. Kalau capek, istirahat dulu ya.
+                Kamu nggak harus selalu kuat. 🥺
+            </p>
+
+            <p>
+                Pokoknya hari ini kamu harus senyum
+                terus, karena kamu adalah birthday
+                person paling lucu sedunia!
+            </p>
+
+            <div class="letter-sign">
+                With love,<br>
+                <strong>Aku 🩵</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri foto -->
+    <section class="section gallery-section">
+        <p class="section-label">♡ OUR LITTLE MEMORIES ♡</p>
+        <h2>Little Pieces of Happiness 📸</h2>
+
+        <p class="section-description">
+            Beberapa potongan kenangan yang manis.
+        </p>
+
+        <div class="gallery">
+            <div class="polaroid">
+                <img src="foto1.jpg" alt="Foto kenangan pertama">
+                <p>My Favorite Person ☁️</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="foto2.jpg" alt="Foto kenangan kedua">
+                <p>Cutest Smile 🧸</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="foto3.jpg" alt="Foto kenangan ketiga">
+                <p>Sweet Memories 🩵</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kue ulang tahun -->
+    <section class="section cake-section">
+        <p class="section-label">♡ MAKE A WISH ♡</p>
+        <h2>Birthday Cake Time! 🎂</h2>
+
+        <p class="section-description">
+            Jangan lupa buat permintaan yaa!
+        </p>
+
+        <div class="cake-container">
+            <div class="flame" id="flame">🔥</div>
+            <div class="candle"></div>
+            <div class="cake-top"></div>
+            <div class="cake-middle"></div>
+            <div class="cake-bottom"></div>
+            <div class="cake-plate"></div>
+        </div>
+
+        <p id="wishText">
+            Make a wish, Sayang! ✨
+        </p>
+
+        <button class="primary-btn"
+                onclick="blowCandle()">
+            Tiup Lilinnya! 🕯️
+        </button>
+    </section>
+
+    <!-- Bagian lucu -->
+    <section class="section fun-section">
+        <p class="section-label">♡ OFFICIAL BIRTHDAY RULES ♡</p>
+        <h2>Today's Special Rules 🤣</h2>
+
+        <div class="rules">
+            <div>🍰 Hari ini wajib makan kue!</div>
+            <div>🧸 Dilarang sedih, harus happy!</div>
+            <div>☁️ Overthinking libur dulu ya!</div>
+            <div>💗 Wajib menerima banyak kasih sayang!</div>
+            <div>🎁 Harus percaya kalau kamu spesial!</div>
+            <div>🤏 Jangan lupa traktir Aku!</div>
+        </div>
+
+        <div class="funny-note">
+            <span>🚨 BREAKING NEWS 🚨</span>
+            <h3>
+                Ada seseorang yang makin tua,
+                tapi tetap gemes!
+            </h3>
+            <p>Yes, that's you, Sayang! HAHAHA 🤣</p>
+        </div>
+    </section>
+
+    <!-- Kejutan terakhir -->
+    <section class="section ending">
+        <div class="ending-icon">🌙 ⭐ ☁️</div>
+        <h2>One More Thing...</h2>
+
+        <p>
+            Terima kasih sudah menjadi dirimu sendiri.
+            Semoga dunia selalu baik kepadamu.
+        </p>
+
+        <button class="primary-btn"
+                onclick="finalSurprise()">
+            Klik untuk kejutan terakhir! 🩵
+        </button>
+    </section>
+
+    <!-- Popup pertama -->
+    <div class="overlay" id="giftPopup">
+        <div class="popup-card">
+            <div class="popup-emoji">🎁🧸🩵</div>
+            <h2>Surpriseee!</h2>
+            <p>
+                Yeayyy! Kamu berhasil membuka hadiah
+                rahasia! Selamat ulang tahun,
+                manusia paling gemasss!
+            </p>
+            <button class="primary-btn"
+                    onclick="closeGift()">
+                Awww! 💗
+            </button>
+        </div>
+    </div>
+
+    <!-- Popup terakhir -->
+    <div class="overlay" id="finalPopup">
+        <div class="popup-card final-card">
+            <div class="popup-emoji">🥹💗☁️</div>
+            <h2>For You, Sayang</h2>
+            <p>
+                Kalau suatu hari kamu merasa dunia
+                sedang tidak baik-baik saja,
+                ingat bahwa kamu tetap berharga.
+            </p>
+            <p>
+                Semoga panjang umur, sehat selalu,
+                dimudahkan segala urusannya,
+                dan bahagia selalu.
+            </p>
+            <h3>Happy Birthday, Sayang! 🩵</h3>
+            <p class="signature">Love, Aku ♡</p>
+
+            <button class="primary-btn"
+                    onclick="closeFinal()">
+                I Love This! 🥺
+            </button>
+        </div>
+    </div>
+
+    <footer>
+        <div>☁️ 🩵 ⭐ 🧸</div>
+        <h2>Made With Love</h2>
+        <p>Especially for Sayang ♡</p>
+        <small>© 2026 | A</small>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
